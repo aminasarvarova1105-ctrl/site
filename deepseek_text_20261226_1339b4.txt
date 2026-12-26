@@ -1,0 +1,18 @@
+site/
+├── index.html
+├── kremlin.html
+├── kul-sharif.html
+├── suyumbike.html
+├── bauman.html
+├── gallery.html
+├── about.html
+├── css/
+│   └── style.css
+└── images/
+    ├── kremlin.jpg
+    ├── kul-sharif.jpg
+    ├── suyumbike.jpg
+    ├── bauman.jpg
+    ├── kazan-1.jpg
+    ├── kazan-2.jpg
+    └── kazan-3.jpg
